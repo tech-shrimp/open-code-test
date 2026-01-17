@@ -16,9 +16,6 @@ export default function Navigation() {
         
         {/* Desktop Menu */}
         <div className="hidden md:flex gap-8 items-center font-medium">
-          <Link href="/pets" className="text-navy/70 hover:text-coral transition-colors">
-            Find a Pet
-          </Link>
           <Link href="/contact" className="text-navy/70 hover:text-coral transition-colors">
             Contact
           </Link>
@@ -40,13 +37,6 @@ export default function Navigation() {
 
         {/* Mobile Menu Overlay */}
         <div className={`fixed inset-0 bg-cream z-40 flex flex-col items-center justify-center gap-8 transition-all duration-300 md:hidden ${isOpen ? 'opacity-100 visible' : 'opacity-0 invisible pointer-events-none'}`}>
-          <Link 
-            href="/pets" 
-            className="text-2xl font-bold text-navy hover:text-coral"
-            onClick={() => setIsOpen(false)}
-          >
-            Find a Pet
-          </Link>
           <Link 
             href="/contact" 
             className="text-2xl font-bold text-navy hover:text-coral"
